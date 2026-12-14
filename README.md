@@ -47,5 +47,8 @@ java -jar StegExpose.jar suspect.jpg
 ## OUTPUT:
 List of Images with Steganography Detection Scores and File Signature Details
 
+<img width="1920" height="1140" alt="image" src="https://github.com/user-attachments/assets/e58cb2b3-5245-4176-a4a4-16d0dcf50140" />
+
+
 ## RESULT:
 Hidden data was successfully detected and file signatures were analyzed for irregularities.
